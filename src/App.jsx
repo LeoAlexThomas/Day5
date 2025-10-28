@@ -1,13 +1,11 @@
 import { useState } from "react";
-import UserList from "./Components/UserList";
+import MemoizationSection from "./Components/MemoizationSection";
 
 const App = () => {
-  const [users, setUsers] = useState([]);
-
   return (
     <div>
       <h1>User List</h1>
-      <UserList userList={users} setUserList={setUsers} />
+      <MemoizationSection />
     </div>
   );
 };
